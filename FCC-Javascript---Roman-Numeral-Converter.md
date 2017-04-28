@@ -52,4 +52,6 @@ Here is the code I came up with that works. It is written to work up until 3999.
     //test with this line convertToRoman(99);
 
 **>>>END-CODE<<<**
-I then found a more efficient solution by Quincy Larson himself here: https://github.com/freeCodeCamp/freeCodeCamp/wiki/Algorithm-Roman-Numeral-Converter. I like the "basic" solution provided much more than the "intermediate" solution provided.
+
+I then found a more efficient solution by Quincy Larson himself here: https://github.com/freeCodeCamp/freeCodeCamp/wiki/Algorithm-Roman-Numeral-Converter. 
+I like the "basic" solution provided much more than the "intermediate" solution provided.
