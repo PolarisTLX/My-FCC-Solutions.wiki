@@ -4,14 +4,15 @@ Here is the code I came up with that works. It is written to work up until 3999.
 
 **>>>CODE<<<**
 
-function convertToRoman(num) {`
+    function convertToRoman(num) {`
 
-var newArray = [];
+    var newArray = [];
 
-//5000 
+    //5000 
 
-var symbol_5000 = num % 5000;
-if (symbol_5000 < 4000 && symbol_5000 > 900){ for (i=1000; i < symbol_5000+1; i +=1000){ newArray.push("M"); } } if (symbol_5000 >= 4000 && symbol_10000 < 9000){ newArray.push("M?"); }//not used above 4000
+    var symbol_5000 = num % 5000;
+    if (symbol_5000 < 4000 && symbol_5000 > 900){ for (i=1000; i < symbol_5000+1; i +=1000){ newArray.push("M"); } } if 
+    (symbol_5000 >= 4000 && symbol_10000 < 9000){ newArray.push("M?"); }//not used above 4000
 
 // 1000 
 
