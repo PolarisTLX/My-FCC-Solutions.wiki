@@ -51,7 +51,8 @@ Here is the code I came up with that works. It is written to work up until 3999.
     console.log(finalArray); 
     return finalArray; }
 
-    //test with this line convertToRoman(99);
+    //test with this line 
+    convertToRoman(99);
 
 **>>>END-CODE<<<**
 
