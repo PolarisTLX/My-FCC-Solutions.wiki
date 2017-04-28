@@ -46,8 +46,10 @@ Here is the code I came up with that works. It is written to work up until 3999.
       for (i=0; i < symbol_5; i++){ newArray.push("I"); } }
     if (symbol_10 == 4){ newArray.push("IV"); }
 
-    //finalcode
-    finalArray = newArray.join(""); console.log(finalArray); return finalArray; }
+    //final code
+    finalArray = newArray.join(""); 
+    console.log(finalArray); 
+    return finalArray; }
 
     //test with this line convertToRoman(99);
 
