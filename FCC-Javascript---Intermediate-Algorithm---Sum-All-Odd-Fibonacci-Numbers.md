@@ -11,8 +11,8 @@ For example, sumFibs(10) should return 10 because all odd Fibonacci numbers less
       var fibNumF = 1;
   
       while (fibNum3 <= num){    
-        if (fibNum3 % 2 !==0){   //only add to fibNumF is the latest numer is odd.
-           fibNumF += fibNum3;    //to acount for the first 2 numbers in Fibonacci is 1 and 1.
+        if (fibNum3 % 2 !==0){   //only add to fibNumF is the latest number is odd.
+           fibNumF += fibNum3;    //to account for the first 2 numbers in Fibonacci are 1 and 1.
            console.log(fibNumF);
         }
         fibNum3 = fibNum1 + fibNum2;
