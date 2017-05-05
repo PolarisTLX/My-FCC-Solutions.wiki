@@ -15,7 +15,8 @@ Difficulty = 3/5, due to the fact that this is a considerably abstract concept /
     }
 
     truthCheck([{"user": "Tinky-Winky", "sex": "male"}, {"user": "Dipsy", "sex": "male"}, {"user": "Laa-Laa", "sex": "female"}, {"user": "Po", "sex": "female"}], "sex");
-//this example should return true as each item has a key = sex and each key has a valid "truthy" value.
+    //this example should return true as each item has a key = sex and each key has a valid "truthy" value.
 
-truthCheck([{"name": "Pete", "onBoat": true}, {"name": "Repeat", "onBoat": true}, {"name": "FastFoward", "onBoat": null}], "onBoat") 
+truthCheck([{"name": "Pete", "onBoat": true}, {"name": "Repeat", "onBoat": true}, {"name": "FastFoward", "onBoat": null}], "onBoat")
+ 
 should return false due to onBoat = null, which is not "truthy"
