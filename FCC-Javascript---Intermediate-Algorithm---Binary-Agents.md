@@ -20,13 +20,19 @@ Difficulty = 1/5. More than one way to solve it.
 
     binaryAgent("YOUR BINARY STRING GOES HERE");
 
-Another more compact method:
+Another more compact method (but only work in ES6) due to "=>":
 
     function binaryAgent(str) {
   
       var translated;
 
       translated = str.replace(/\d+./g,translated=>String.fromCharCode('0b'+translated));
+      //regular expression /\d+./g : 
+      //"d+." means one or more digits followed by one different character, in this case a space
+      //the g flag means search the pattern more than once
+
+      //translated=>String.fromCharCode('0b'+translated)
+      //a function here is specified by =>, where the argument (translated) will be the found string (the sequence of digits followed by a space) and the value of the function is what is replaced (in this case, a single character for each binary sequence).
 
       console.log(translated);
       return translated;  
