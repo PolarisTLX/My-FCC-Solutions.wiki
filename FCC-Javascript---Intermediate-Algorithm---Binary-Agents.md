@@ -19,4 +19,17 @@ Difficulty = 1/5. More than one way to solve it.
     }
 
     binaryAgent("YOUR BINARY STRING GOES HERE");
+
+Another more compact method:
+
+    function binaryAgent(str) {
+  
+      var translated;
+
+      translated = str.replace(/\d+./g,translated=>String.fromCharCode('0b'+translated));
+
+      console.log(translated);
+      return translated;  
+    }
+    binaryAgent("YOUR BINARY STRING GOES HERE");
     
