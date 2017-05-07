@@ -87,16 +87,16 @@ For this challenge you will be presented with a string such as 800-692-7753 or 8
 
 Some source material:
 
-var str = 'hello world!';
-var result = /^hello/.test(str);
-console.log(result); // true
+//var str = 'hello world!';
+//var result = /^hello/.test(str);
+//console.log(result); // true
 
 
-var format = /[ !@#$%^&*()_+\-=\[\]{};':"\\|,.<>\/?]/;
-              ^                                    ^   
-document.write(format.test("My@string-with(some%text)") + "<br/>");
-document.write(format.test("My string with spaces") + "<br/>");
-document.write(format.test("MyStringContainingNoSpecialChars"));
+//var format = /[ !@#$%^&*()_+\-=\[\]{};':"\\|,.<>\/?]/;
+//              ^                                    ^   
+//document.write(format.test("My@string-with(some%text)") + "<br/>");
+//document.write(format.test("My string with spaces") + "<br/>");
+//document.write(format.test("MyStringContainingNoSpecialChars"));
 
 The anchors (like ^ start of string/line, $ end od string/line and \b word boundaries) can restrict matches at specific places in a string. When using ^ the regex engine checks if the next subpattern appears right at the start of the string (or line if /m modifier is declared in the regex). Same case with $: the preceding subpattern should match right at the end of the string.
 
