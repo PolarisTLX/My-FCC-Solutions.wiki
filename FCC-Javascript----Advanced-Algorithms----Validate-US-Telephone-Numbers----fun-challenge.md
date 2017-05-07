@@ -87,12 +87,6 @@ var result = /^hello/.test(str);
 console.log(result); // true  
 
 
-var format = /[ !@#$%^&*()_+\-=\[\]{};':"\\|,.<>\/?]/;  
-              ^                                    ^   
-document.write(format.test("My@string-with(some%text)") + "<br/>");  
-document.write(format.test("My string with spaces") + "<br/>");  
-document.write(format.test("MyStringContainingNoSpecialChars"));  
-
 The anchors (like ^ start of string/line, $ end od string/line and \b word boundaries) can restrict matches at specific places in a string. When using ^ the regex engine checks if the next subpattern appears right at the start of the string (or line if /m modifier is declared in the regex). Same case with $: the preceding subpattern should match right at the end of the string.
 
 In your case, you want to check the existence of the special character from the set anywhere in the string. Even if it is only one, you want to return false. Thus, you should remove the anchors, and the quantifier *. The * quantifier would match even an empty string, thus we must remove it in order to actually check for the presence of at least 1 special character (actually, without any quantifiers we check for exactly one occurrence, same as if we were using {1} limiting quantifier).
