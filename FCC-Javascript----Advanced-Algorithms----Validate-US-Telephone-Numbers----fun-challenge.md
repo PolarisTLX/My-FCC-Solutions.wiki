@@ -66,9 +66,8 @@ For this challenge you will be presented with a string such as 800-692-7753 or 8
   
       //Fifth: If a ( or ) is used, there must 2 of them, or none at all, or return false
       var onlyParenth = str.replace(/[^\(\)]/g,'');
-      console.log(onlyParenth);
-      console.log(onlyParenth.length);
-      if (!(onlyParenth.length === 0 || onlyParenth.length == 2)){    //if(!(a || b))  means neither a nor b
+
+      if (!(onlyParenth.length === 0 || onlyParenth.length == 2)){    //THIS WAS REALLY ANNOYING!!!
         result = false;
       }
   
@@ -77,15 +76,13 @@ For this challenge you will be presented with a string such as 800-692-7753 or 8
         if (/\(\d{3}\)/.test(str) === false){
           result = false;
         }
-      }
-      // \( is for the opening (,   \) is for the closing) 
-      //x{n}	Matches exactly n occurrences of the preceding item x.
- 
+        // \( is for the opening (,   \) is for the closing) 
+        //x{n}	Matches exactly n occurrences of the preceding item x.
+      } 
   
       console.log(result);
       return result;  
     }
-
     telephoneCheck("555-(555)-5555");
 
 Some source material:
