@@ -1,8 +1,7 @@
 Difficulty: 3/5 because I am not strong in dealing with Objects key:value pairs in Javascript.
-
 I suspect I did not solve this using the method that was intended.
 
-TASK:
+TASK:  
 You are given a JSON object representing a part of your musical album collection. Each album has several properties and a unique id number as its key. Not all albums have complete information.
 
 Write a function which takes an album's id (like 2548), a property prop (like "artist" or "tracks"), and a value (like "Addicted to Love") to modify the data in this collection.
